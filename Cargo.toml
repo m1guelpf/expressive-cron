@@ -1,0 +1,13 @@
+[package]
+license = "MIT"
+edition = "2024"
+version = "0.1.0"
+readme = "README.md"
+name = "expressive-cron"
+authors = ["Miguel Piedrafita <rust@miguel.build>"]
+repository = "https://github.com/m1guelpf/expressive-cron"
+description = "A fluent builder for cron expressions, inspired by Laravel."
+
+[dependencies]
+chrono = "0.4"
+chrono-tz = "0.10"
